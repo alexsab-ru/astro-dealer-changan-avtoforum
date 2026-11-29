@@ -415,24 +415,6 @@
       </images>
     </car>
     <car>
-      <unique_id>ED3A3DKE8TA017039</unique_id>
-      <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-luxury-grey-2026/</url>
-      <mark_id>Changan</mark_id>
-      <folder_id>UNI-S</folder_id>
-      <year>2026</year>
-      <vin>ED3A3DKE8TA017039</vin>
-      <price>3079900</price>
-      <sale_price>3030000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>40000</max_benefit>
-      <run>0</run>
-      <description>Автомобиль Changan UNI-S, Люкс, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
-      <images>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA017039/0/full.webp?v=7f17357c6f5d</image>
-      </images>
-    </car>
-    <car>
       <unique_id>ED3A3DKE8TA019325</unique_id>
       <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-luxury-black-2026/</url>
       <mark_id>Changan</mark_id>
@@ -1087,35 +1069,6 @@
       <description>Автомобиль Changan UNI-Z, Техно, 1.5 AMT (147 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E4TL210691/0/full.webp?v=83439b2d6253</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LS4ASE2E5TA707230</unique_id>
-      <url>https://avto.avtoforum-changanauto.ru/cars/changan-cs75-pro-15-amt-147-hp-techno-5-seat-white-2026/</url>
-      <mark_id>Changan</mark_id>
-      <folder_id>CS75 Pro</folder_id>
-      <year>2026</year>
-      <vin>LS4ASE2E5TA707230</vin>
-      <price>3155000</price>
-      <sale_price>3050000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>белый</color>
-      <run>0</run>
-      <description>Автомобиль Changan CS75 Pro, Техно 5 мест, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/0/full.webp?v=6e84e1e42937</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/1/full.webp?v=512427bdb40d</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/2/full.webp?v=f10e63e9956b</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/3/full.webp?v=227b700045c6</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/4/full.webp?v=dc144aa56bad</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/5/full.webp?v=b95ab58112f8</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/6/full.webp?v=873aed05aa48</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/7/full.webp?v=d7ed010d2374</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/8/full.webp?v=331d7aac3029</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/9/full.webp?v=913c4c7ebd04</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E5TA707230/10/full.webp?v=a2c4d1b1a5c0</image>
       </images>
     </car>
     <car>
