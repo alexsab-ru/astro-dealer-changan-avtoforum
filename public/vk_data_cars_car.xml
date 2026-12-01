@@ -2,6 +2,42 @@
 <data>
   <cars>
     <car>
+      <unique_id>ED3A3DKE0TA017018</unique_id>
+      <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-luxury-grey-2026/</url>
+      <mark_id>Changan</mark_id>
+      <folder_id>UNI-S</folder_id>
+      <year>2026</year>
+      <vin>ED3A3DKE0TA017018</vin>
+      <price>3079900</price>
+      <sale_price>2990000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>40000</max_benefit>
+      <run>0</run>
+      <description>Автомобиль Changan UNI-S, Люкс, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
+      <images>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE0TA017018/0/full.webp?v=a0355413e6e0</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ED3A3DKE0TA017035</unique_id>
+      <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-luxury-grey-2026/</url>
+      <mark_id>Changan</mark_id>
+      <folder_id>UNI-S</folder_id>
+      <year>2026</year>
+      <vin>ED3A3DKE0TA017035</vin>
+      <price>3079900</price>
+      <sale_price>2990000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>40000</max_benefit>
+      <run>0</run>
+      <description>Автомобиль Changan UNI-S, Люкс, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
+      <images>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE0TA017035/0/full.webp?v=eb366820ba87</image>
+      </images>
+    </car>
+    <car>
       <unique_id>ED3A3DKE2TA014833</unique_id>
       <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-techno-grey-2026/</url>
       <mark_id>Changan</mark_id>
@@ -16,7 +52,7 @@
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
       <images>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/0/full.webp?v=db7339c1b3bd</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/0/full.webp?v=5860e1c180de</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/1/full.webp?v=273df754f81a</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/2/full.webp?v=2ce3fe88c6e2</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/3/full.webp?v=0386f5d7e9a2</image>
@@ -25,7 +61,7 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/6/full.webp?v=07a45eedaa63</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/7/full.webp?v=664479ac7d3c</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/8/full.webp?v=409091929aaf</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/9/full.webp?v=8a156863f9f3</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE2TA014833/9/full.webp?v=caa19f73c540</image>
       </images>
     </car>
     <car>
@@ -140,7 +176,7 @@
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (147 л.с.) 4WD, 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/0/full.webp?v=906232615019</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/0/full.webp?v=d8a4392432f7</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/1/full.webp?v=7de9077a0b54</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/2/full.webp?v=722ffc99dddb</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/3/full.webp?v=60e0535a7d12</image>
@@ -149,7 +185,7 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/6/full.webp?v=0fd5161546ba</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/7/full.webp?v=acb55b1d82ac</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/8/full.webp?v=d47dfef7f524</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/9/full.webp?v=7765460f7b3b</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/9/full.webp?v=2a06b8f99a49</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/10/full.webp?v=dd77d834e9b7</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/11/full.webp?v=3615c6c7bcd2</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE3TA017627/12/full.webp?v=3d3a0f4c8e78</image>
@@ -257,6 +293,25 @@
       </images>
     </car>
     <car>
+      <unique_id>ED3A3DKE4TA019032</unique_id>
+      <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-techno-grey-2026/</url>
+      <mark_id>Changan</mark_id>
+      <folder_id>UNI-S</folder_id>
+      <year>2026</year>
+      <vin>ED3A3DKE4TA019032</vin>
+      <price>3249900</price>
+      <sale_price>3199900</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>40000</max_benefit>
+      <run>0</run>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
+      <images>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/0/full.webp?v=a2a1418289fb</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/1/full.webp?v=500799bd28fc</image>
+      </images>
+    </car>
+    <car>
       <unique_id>ED3A3DKE5TA018083</unique_id>
       <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-techno-black-2026/</url>
       <mark_id>Changan</mark_id>
@@ -317,7 +372,7 @@
       <year>2026</year>
       <vin>ED3A3DKE6TA019226</vin>
       <price>3079900</price>
-      <sale_price>3030000</sale_price>
+      <sale_price>2990000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>40000</max_benefit>
@@ -344,7 +399,7 @@
       <year>2026</year>
       <vin>ED3A3DKE7TA018487</vin>
       <price>3079900</price>
-      <sale_price>3030000</sale_price>
+      <sale_price>2990000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>40000</max_benefit>
@@ -420,8 +475,8 @@
       <images>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/0/full.webp?v=fc6b0ad37891</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/1/full.webp?v=57caeb9fc259</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/2/full.webp?v=effc70a39c31</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/3/full.webp?v=93eb74963a04</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/2/full.webp?v=a8ddbef71631</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/3/full.webp?v=f4a06c40deb8</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/4/full.webp?v=a7cbe9233101</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/5/full.webp?v=fab759b42284</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE8TA019387/6/full.webp?v=f95da487c097</image>
@@ -475,10 +530,10 @@
       <images>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/0/full.webp?v=33e7f4aabdd6</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/1/full.webp?v=1a993c9ab799</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/2/full.webp?v=eb78fbb758a8</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/2/full.webp?v=0c61a500ec1a</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/3/full.webp?v=c743ad08f779</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/4/full.webp?v=3f9d42b31cff</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/5/full.webp?v=4bcfe9f7c89e</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/5/full.webp?v=f1a06b52ecab</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/6/full.webp?v=07e5596e6966</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKEXTA018743/7/full.webp?v=23f43c009d28</image>
       </images>
@@ -491,10 +546,10 @@
       <year>2026</year>
       <vin>ED3CSE2A8TA001339</vin>
       <price>4299900</price>
-      <sale_price>3899900</sale_price>
+      <sale_price>4049900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>310000</max_benefit>
+      <max_benefit>110000</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan CS75 Plus, Техно, 2.0 AT (235 л.с.) 4WD, 2026 г.</description>
       <images>
@@ -525,10 +580,10 @@
       <year>2026</year>
       <vin>ED3STHFM3S0002742</vin>
       <price>3329900</price>
-      <sale_price>2599900</sale_price>
+      <sale_price>2899900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>480000</max_benefit>
+      <max_benefit>130000</max_benefit>
       <color>серебряный</color>
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (181 л.с.), 2026 г., серебряный</description>
@@ -573,7 +628,7 @@
       <year>2026</year>
       <vin>ED3STHFM6S0008633</vin>
       <price>3229900</price>
-      <sale_price>2599900</sale_price>
+      <sale_price>2899900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>480000</max_benefit>
@@ -621,10 +676,10 @@
       <year>2026</year>
       <vin>ED3STHFM9S0008559</vin>
       <price>3329900</price>
-      <sale_price>2599900</sale_price>
+      <sale_price>2899900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>480000</max_benefit>
+      <max_benefit>130000</max_benefit>
       <color>красный</color>
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (181 л.с.), 2026 г., красный</description>
@@ -650,10 +705,10 @@
       <year>2026</year>
       <vin>ED3STHFMXS0005864</vin>
       <price>3229900</price>
-      <sale_price>2599900</sale_price>
+      <sale_price>2899900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>480000</max_benefit>
+      <max_benefit>130000</max_benefit>
       <color>белый</color>
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (181 л.с.), 2026 г., белый</description>
@@ -675,10 +730,10 @@
       <year>2025</year>
       <vin>ED3STHFMXS0007727</vin>
       <price>3179900</price>
-      <sale_price>2499900</sale_price>
+      <sale_price>2849900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>550000</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>черный</color>
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (181 л.с.), 2025 г., черный</description>
@@ -709,10 +764,10 @@
       <year>2024</year>
       <vin>LS4ASE2A8RJ106027</vin>
       <price>4779900</price>
-      <sale_price>4199900</sale_price>
+      <sale_price>4499900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
+      <max_benefit>0</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan CS95, Техно, 2.0 AT (226 л.с.) 4WD, 2024 г.</description>
       <images>
@@ -736,10 +791,10 @@
       <year>2025</year>
       <vin>LS4ASE2A8SD014338</vin>
       <price>4099900</price>
-      <sale_price>3499900</sale_price>
+      <sale_price>3849900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>510000</max_benefit>
+      <max_benefit>110000</max_benefit>
       <color>белый</color>
       <run>0</run>
       <description>Автомобиль Changan CS75 Plus, Люкс, 2.0 AT (235 л.с.) 4WD, 2025 г., белый</description>
@@ -806,10 +861,10 @@
       <year>2025</year>
       <vin>LS4ASE2A9SD013408</vin>
       <price>4249900</price>
-      <sale_price>3899900</sale_price>
+      <sale_price>3990000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>310000</max_benefit>
+      <max_benefit>110000</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan CS75 Plus, Техно, 2.0 AT (235 л.с.) 4WD, 2025 г.</description>
       <images>
@@ -837,10 +892,10 @@
       <year>2025</year>
       <vin>LS4ASE2AXSA998335</vin>
       <price>4929900</price>
-      <sale_price>3999900</sale_price>
+      <sale_price>4399900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>730000</max_benefit>
+      <max_benefit>230000</max_benefit>
       <color>белый</color>
       <run>0</run>
       <description>Автомобиль Changan UNI-K, Техно+, 2.0 AT (226 л.с.) 4WD, 2025 г., белый</description>
@@ -888,10 +943,10 @@
       <year>2025</year>
       <vin>LS4ASE2AXSA998691</vin>
       <price>4929900</price>
-      <sale_price>3999900</sale_price>
+      <sale_price>4399900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>730000</max_benefit>
+      <max_benefit>230000</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan UNI-K, Техно+, 2.0 AT (226 л.с.) 4WD, 2025 г.</description>
       <images>
@@ -945,10 +1000,10 @@
       <year>2025</year>
       <vin>LS4ASE2E2SA251251</vin>
       <price>3179900</price>
-      <sale_price>2499900</sale_price>
+      <sale_price>2849900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>550000</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>черный</color>
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (181 л.с.), 2025 г., черный</description>
@@ -1009,32 +1064,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LS4ASE2E6TB082671</unique_id>
-      <url>https://avto.avtoforum-changanauto.ru/cars/changan-cs35-max-15-amt-147-hp-techno-black-2025/</url>
-      <mark_id>Changan</mark_id>
-      <folder_id>CS35 Max</folder_id>
-      <year>2025</year>
-      <vin>LS4ASE2E6TB082671</vin>
-      <price>2789900</price>
-      <sale_price>2589900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
-      <color>черный</color>
-      <run>0</run>
-      <description>Автомобиль Changan CS35 Max, Техно, 1.5 AMT (147 л.с.), 2025 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/0/full.webp?v=4eec2a6b7ee6</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/1/full.webp?v=038de295352b</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/2/full.webp?v=3a6182c1b63d</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/3/full.webp?v=bb51701a4872</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/4/full.webp?v=c08da0392875</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/5/full.webp?v=bbf063bb51a7</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/6/full.webp?v=3d2b5df93fc6</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E6TB082671/7/full.webp?v=c6c967dd2385</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LS4ASE2E7TA707231</unique_id>
       <url>https://avto.avtoforum-changanauto.ru/cars/changan-cs75-pro-15-amt-147-hp-techno-5-seat-white-2026/</url>
       <mark_id>Changan</mark_id>
@@ -1071,10 +1100,10 @@
       <year>2026</year>
       <vin>LS4ASE2E7TB085045</vin>
       <price>2839900</price>
-      <sale_price>2639900</sale_price>
+      <sale_price>2699900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>черный</color>
       <run>0</run>
       <description>Автомобиль Changan CS35 Max, Техно, 1.5 AMT (147 л.с.), 2026 г., черный</description>
@@ -1097,10 +1126,10 @@
       <year>2025</year>
       <vin>LS4ASE2E8SB413524</vin>
       <price>2789900</price>
-      <sale_price>2589900</sale_price>
+      <sale_price>2649900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>белый</color>
       <run>0</run>
       <description>Автомобиль Changan CS35 Max, Техно, 1.5 AMT (147 л.с.), 2025 г., белый</description>
@@ -1218,10 +1247,10 @@
       <year>2024</year>
       <vin>LS5A2DKR9SA960669</vin>
       <price>2589900</price>
-      <sale_price>2199900</sale_price>
+      <sale_price>2399900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>250000</max_benefit>
+      <max_benefit>0</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan Eado Plus, Техно, 1.4 AMT (155 л.с.), 2024 г.</description>
       <images>
@@ -1237,6 +1266,26 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A2DKR9SA960669/9/full.webp?v=d4f6d77e9fef</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A2DKR9SA960669/10/full.webp?v=7fdea60e2975</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A2DKR9SA960669/11/full.webp?v=c2ef7710a1f0</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LS5A3DKE0TA223968</unique_id>
+      <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-luxury-white-2026/</url>
+      <mark_id>Changan</mark_id>
+      <folder_id>UNI-S</folder_id>
+      <year>2026</year>
+      <vin>LS5A3DKE0TA223968</vin>
+      <price>3079900</price>
+      <sale_price>2990000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>40000</max_benefit>
+      <color>белый</color>
+      <run>0</run>
+      <description>Автомобиль Changan UNI-S, Люкс, 1.5 AMT (147 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE0TA223968/0/full.webp?v=d16734b48bc4</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE0TA223968/1/full.webp?v=be2eacd16abb</image>
       </images>
     </car>
     <car>
@@ -1277,15 +1326,15 @@
       <year>2024</year>
       <vin>LS5A3DKE7SA994328</vin>
       <price>3309900</price>
-      <sale_price>2699900</sale_price>
+      <sale_price>2859900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>470000</max_benefit>
+      <max_benefit>230000</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan UNI-T, Техно_25, 1.5 AMT (167 л.с.), 2024 г.</description>
       <images>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/0/full.webp?v=e3e2aa167290</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/1/full.webp?v=e796bc98a2f9</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/1/full.webp?v=50e22e5c25f3</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/2/full.webp?v=0ffc726144f8</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/3/full.webp?v=16281011e0b0</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/4/full.webp?v=11eba0396042</image>
@@ -1293,7 +1342,7 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/6/full.webp?v=83f97a3e50d9</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/7/full.webp?v=48fb2326b3fc</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/8/full.webp?v=e574529a9a6a</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/9/full.webp?v=e3cac41b6281</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/9/full.webp?v=5ec8450230c1</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/10/full.webp?v=fda030873f12</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/11/full.webp?v=511da5978008</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE7SA994328/12/full.webp?v=e756b660c163</image>
@@ -1354,10 +1403,10 @@
       <year>2024</year>
       <vin>LS5A3DKE8SA994242</vin>
       <price>3309900</price>
-      <sale_price>2699900</sale_price>
+      <sale_price>2859000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>470000</max_benefit>
+      <max_benefit>230000</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan UNI-T, Техно_25, 1.5 AMT (167 л.с.), 2024 г.</description>
       <images>
@@ -1391,6 +1440,25 @@
       </images>
     </car>
     <car>
+      <unique_id>LS5A3DKE9TA213827</unique_id>
+      <url>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-luxury-black-2026/</url>
+      <mark_id>Changan</mark_id>
+      <folder_id>UNI-S</folder_id>
+      <year>2026</year>
+      <vin>LS5A3DKE9TA213827</vin>
+      <price>3079900</price>
+      <sale_price>2990000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>40000</max_benefit>
+      <color>черный</color>
+      <run>0</run>
+      <description>Автомобиль Changan UNI-S, Люкс, 1.5 AMT (147 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE9TA213827/0/full.webp?v=6e7758ccc3f6</image>
+      </images>
+    </car>
+    <car>
       <unique_id>LS5A3DKR8SA005665</unique_id>
       <url>https://avto.avtoforum-changanauto.ru/cars/changan-cs35-plus-i-facelift-14-amt-150-hp-techno-grey-2025/</url>
       <mark_id>Changan</mark_id>
@@ -1398,7 +1466,7 @@
       <year>2025</year>
       <vin>LS5A3DKR8SA005665</vin>
       <price>2839900</price>
-      <sale_price>2190000</sale_price>
+      <sale_price>2390000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>280000</max_benefit>
@@ -1434,10 +1502,10 @@
       <year>2025</year>
       <vin>LS5A3DKR8SA005875</vin>
       <price>2839900</price>
-      <sale_price>2190000</sale_price>
+      <sale_price>2390000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>280000</max_benefit>
+      <max_benefit>80000</max_benefit>
       <run>0</run>
       <description>Автомобиль Changan CS35 Plus, Техно, 1.4 AMT (150 л.с.), 2025 г.</description>
       <images>
@@ -1470,10 +1538,10 @@
       <year>2025</year>
       <vin>LS5A3DKR9SA005612</vin>
       <price>2839900</price>
-      <sale_price>2190000</sale_price>
+      <sale_price>2390000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>280000</max_benefit>
+      <max_benefit>80000</max_benefit>
       <color>серебряный</color>
       <run>0</run>
       <description>Автомобиль Changan CS35 Plus, Техно, 1.4 AMT (150 л.с.), 2025 г., серебряный</description>
@@ -1506,7 +1574,7 @@
       <year>2025</year>
       <vin>LS5A3DKR9SA006534</vin>
       <price>2839900</price>
-      <sale_price>2190000</sale_price>
+      <sale_price>2390000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>280000</max_benefit>
@@ -1514,7 +1582,7 @@
       <run>0</run>
       <description>Автомобиль Changan CS35 Plus, Техно, 1.4 AMT (150 л.с.), 2025 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/0/full.webp?v=240b9dc46a1d</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/0/full.webp?v=7598b9ca8eb1</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/1/full.webp?v=8db8319930ba</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/2/full.webp?v=c447f0f4001e</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/3/full.webp?v=aabe7c39e606</image>
@@ -1524,7 +1592,7 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/7/full.webp?v=69b0278135b6</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/8/full.webp?v=5d49a0ec5c0d</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/9/full.webp?v=3dfb9d44c517</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/10/full.webp?v=3112d28db04c</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/10/full.webp?v=139e3a8e7be3</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKR9SA006534/11/full.webp?v=4bae62fcfe36</image>
       </images>
     </car>
@@ -1536,10 +1604,10 @@
       <year>2025</year>
       <vin>LS5A3DKR9SA010390</vin>
       <price>2839900</price>
-      <sale_price>2190000</sale_price>
+      <sale_price>2390000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>280000</max_benefit>
+      <max_benefit>80000</max_benefit>
       <color>красный</color>
       <run>0</run>
       <description>Автомобиль Changan CS35 Plus, Техно, 1.4 AMT (150 л.с.), 2025 г., красный</description>
@@ -1614,14 +1682,14 @@
       <images>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/0/full.webp?v=b88797210988</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/1/full.webp?v=6547a69fa762</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/2/full.webp?v=16d2448f66f4</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/2/full.webp?v=d15f4b11c9a1</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/3/full.webp?v=6b565b1ae6bd</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/4/full.webp?v=e7b624676123</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/5/full.webp?v=19b95f5d5519</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/6/full.webp?v=d511b43a609d</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/7/full.webp?v=994161a54070</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/8/full.webp?v=03338b50d847</image>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/9/full.webp?v=a435f468ebee</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/9/full.webp?v=449e716827d3</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/10/full.webp?v=a0897402d9a9</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/11/full.webp?v=9553ff6851b4</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LSCBBZ2A9TG802836/12/full.webp?v=b1ce48724fec</image>

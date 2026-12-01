@@ -8,13 +8,13 @@
   {
     "brand": "Changan",
     "model": "CS35 MAX",
-    "price": 2589900,
-    "benefit": 200000
+    "price": 2649900,
+    "benefit": 0
   },
   {
     "brand": "Changan",
     "model": "CS35PLUS",
-    "price": 2190000,
+    "price": 2390000,
     "benefit": 280000
   },
   {
@@ -26,20 +26,20 @@
   {
     "brand": "Changan",
     "model": "CS75PLUS",
-    "price": 3499900,
-    "benefit": 510000
+    "price": 3849900,
+    "benefit": 110000
   },
   {
     "brand": "Changan",
     "model": "CS95",
-    "price": 4199900,
-    "benefit": 300000
+    "price": 4499900,
+    "benefit": 0
   },
   {
     "brand": "Changan",
     "model": "EADO PLUS",
-    "price": 2199900,
-    "benefit": 250000
+    "price": 2399900,
+    "benefit": 0
   },
   {
     "brand": "Changan",
@@ -51,19 +51,19 @@
     "brand": "Changan",
     "model": "UNI-K",
     "price": 3700000,
-    "benefit": 730000
+    "benefit": 230000
   },
   {
     "brand": "Changan",
     "model": "UNI-S",
-    "price": 2499900,
-    "benefit": 550000
+    "price": 2849900,
+    "benefit": 480000
   },
   {
     "brand": "Changan",
     "model": "UNI-T",
-    "price": 2699900,
-    "benefit": 470000
+    "price": 2859000,
+    "benefit": 230000
   },
   {
     "brand": "Changan",
