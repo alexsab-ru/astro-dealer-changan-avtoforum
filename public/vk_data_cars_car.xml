@@ -309,6 +309,8 @@
       <images>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/0/full.webp?v=a2a1418289fb</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/1/full.webp?v=500799bd28fc</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/2/full.webp?v=e7b3660225fb</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/3/full.webp?v=d6fb8eb01ae1</image>
       </images>
     </car>
     <car>
@@ -1286,6 +1288,8 @@
       <images>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE0TA223968/0/full.webp?v=d16734b48bc4</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE0TA223968/1/full.webp?v=be2eacd16abb</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE0TA223968/2/full.webp?v=0105c4767919</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS5A3DKE0TA223968/3/full.webp?v=e5bb3fa81a7c</image>
       </images>
     </car>
     <car>
@@ -1326,7 +1330,7 @@
       <year>2024</year>
       <vin>LS5A3DKE7SA994328</vin>
       <price>3309900</price>
-      <sale_price>2859900</sale_price>
+      <sale_price>2899900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>230000</max_benefit>
@@ -1403,7 +1407,7 @@
       <year>2024</year>
       <vin>LS5A3DKE8SA994242</vin>
       <price>3309900</price>
-      <sale_price>2859000</sale_price>
+      <sale_price>2899000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>230000</max_benefit>
