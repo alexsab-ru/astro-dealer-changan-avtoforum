@@ -531,29 +531,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LS4ASE2A9SA996947</id>
-    <link>https://avto.avtoforum-changanauto.ru/cars/changan-uni-k-20-at-226-hp-4wd-techno-grey-2024/</link>
-    <brand>Changan</brand>
-    <model>UNI-K</model>
-    <year>2024</year>
-    <title>Changan UNI-K Техно 2024</title>
-    <image_link>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2A9SA996947/0/full.webp?v=1af615441b38</image_link>
-    <price>4699900 RUB</price>
-    <sale_price>3700000 RUB</sale_price>
-    <min_price>3700000 RUB</min_price>
-    <max_price>4699900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-K, Техно, 2.0 AT (226 л.с.) 4WD, 2024 г.</description>
-    <exterior_color>grey</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LS4ASE2A9SA996947</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LS4ASE2A9SD013408</id>
     <link>https://avto.avtoforum-changanauto.ru/cars/changan-cs75-plus-iv-20-at-235-hp-4wd-techno-grey-2025/</link>
     <brand>Changan</brand>
