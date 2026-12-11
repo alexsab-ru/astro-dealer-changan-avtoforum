@@ -738,29 +738,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LS4ASE2E8SB413524</id>
-    <link>https://avto.avtoforum-changanauto.ru/cars/changan-cs35-max-15-amt-147-hp-techno-white-2025/</link>
-    <brand>Changan</brand>
-    <model>CS35 Max</model>
-    <year>2025</year>
-    <title>Changan CS35 Max Техно 2025</title>
-    <image_link>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/LS4ASE2E8SB413524/0/full.webp?v=ecae83251223</image_link>
-    <price>2789900 RUB</price>
-    <sale_price>2649900 RUB</sale_price>
-    <min_price>2649900 RUB</min_price>
-    <max_price>2789900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan CS35 Max, Техно, 1.5 AMT (147 л.с.), 2025 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LS4ASE2E8SB413524</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LS4ASE2E9TA707702</id>
     <link>https://avto.avtoforum-changanauto.ru/cars/changan-cs75-pro-15-amt-147-hp-techno-5-seat-black-2026/</link>
     <brand>Changan</brand>
