@@ -417,7 +417,7 @@
       <year>2026</year>
       <vin>ED3BSE2E3TA003465</vin>
       <price>2839900</price>
-      <sale_price>2749900</sale_price>
+      <sale_price>2699900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>0</max_benefit>
@@ -430,6 +430,8 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E3TA003465/3/full.webp?v=db97a8dc71e7</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E3TA003465/4/full.webp?v=4d46f95b0ef3</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E3TA003465/5/full.webp?v=9c0637d6494e</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E3TA003465/6/full.webp?v=150ee273da0e</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E3TA003465/7/full.webp?v=c58ede8d73ed</image>
       </images>
     </car>
     <car>
@@ -440,7 +442,7 @@
       <year>2026</year>
       <vin>ED3BSE2E7TA002481</vin>
       <price>2839900</price>
-      <sale_price>2749900</sale_price>
+      <sale_price>2699900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>0</max_benefit>
@@ -454,6 +456,8 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA002481/3/full.webp?v=ba9aead88624</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA002481/4/full.webp?v=c8eeb54512bf</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA002481/5/full.webp?v=5784c5674b98</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA002481/6/full.webp?v=187bacf56215</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA002481/7/full.webp?v=6a83bde0e7f9</image>
       </images>
     </car>
     <car>
@@ -464,7 +468,7 @@
       <year>2026</year>
       <vin>ED3BSE2E7TA003551</vin>
       <price>2839900</price>
-      <sale_price>2749900</sale_price>
+      <sale_price>2699900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>0</max_benefit>
@@ -477,6 +481,8 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA003551/3/full.webp?v=955bde02b7aa</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA003551/4/full.webp?v=5c6c99f06392</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA003551/5/full.webp?v=5f59de25a342</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA003551/6/full.webp?v=d4ceb6b045f7</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3BSE2E7TA003551/7/full.webp?v=348f2af034b3</image>
       </images>
     </car>
     <car>
@@ -520,7 +526,7 @@
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
       <vin>ED3STHFM3S0002742</vin>
-      <price>3329900</price>
+      <price>3229900</price>
       <sale_price>2899900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
@@ -1393,7 +1399,7 @@
       <folder_id>Hunter Plus</folder_id>
       <year>2026</year>
       <vin>LSCBBZ2A9TG802836</vin>
-      <price>4069900</price>
+      <price>4099900</price>
       <sale_price>3849900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
