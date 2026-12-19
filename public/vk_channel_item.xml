@@ -25,29 +25,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>ED3A3DKE0TA017035</id>
-    <link>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-luxury-grey-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2026</year>
-    <title>Changan UNI-S Люкс 2026</title>
-    <image_link>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE0TA017035/0/full.webp?v=eb366820ba87</image_link>
-    <price>3079900 RUB</price>
-    <sale_price>2990000 RUB</sale_price>
-    <min_price>2990000 RUB</min_price>
-    <max_price>3079900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Люкс, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>grey</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>ED3A3DKE0TA017035</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>ED3A3DKE2TA017327</id>
     <link>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-techno-grey-2026/</link>
     <brand>Changan</brand>
