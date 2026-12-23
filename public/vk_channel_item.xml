@@ -141,19 +141,19 @@
   </item>
   <item>
     <id>ED3A3DKE4TA019032</id>
-    <link>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-techno-grey-2026/</link>
+    <link>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-techno-white-2026/</link>
     <brand>Changan</brand>
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/0/full.webp?v=a2a1418289fb</image_link>
+    <image_link>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/0/full.webp?v=58115c0f3a4a</image_link>
     <price>3249900 RUB</price>
     <sale_price>3199900 RUB</sale_price>
     <min_price>3199900 RUB</min_price>
     <max_price>3249900 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>grey</exterior_color>
+    <exterior_color>Белый</exterior_color>
     <mileage>
       <value>0</value>
       <unit>KM</unit>
@@ -229,29 +229,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>ED3A3DKE8TA019387</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>ED3A3DKE9TA018684</id>
-    <link>https://avto.avtoforum-changanauto.ru/cars/changan-uni-s-i-facelift-15-amt-147-hp-4wd-techno-gold-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2026</year>
-    <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE9TA018684/0/full.webp?v=b4d979ae546d</image_link>
-    <price>3249900 RUB</price>
-    <sale_price>3199900 RUB</sale_price>
-    <min_price>3199900 RUB</min_price>
-    <max_price>3249900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Техно, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>gold</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>ED3A3DKE9TA018684</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
