@@ -191,6 +191,8 @@
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/3/full.webp?v=4e3376a2edf2</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/4/full.webp?v=20a324108595</image>
         <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/5/full.webp?v=37e3ea2ad411</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/6/full.webp?v=e9b51510c5f1</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE4TA019032/7/full.webp?v=afa1fa7a3bb7</image>
       </images>
     </car>
     <car>
@@ -243,7 +245,8 @@
       <run>0</run>
       <description>Автомобиль Changan UNI-S, Люкс, 1.5 AMT (147 л.с.) 4WD, 2026 г.</description>
       <images>
-        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE6TA022658/0/full.webp?v=ff087e2c92f9</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE6TA022658/0/full.webp?v=5f1eb0ade0ab</image>
+        <image>https://img.upspace.ru/cars/avto.avtoforum-changanauto.ru/new/ED3A3DKE6TA022658/1/full.webp?v=e062a3c16bee</image>
       </images>
     </car>
     <car>
